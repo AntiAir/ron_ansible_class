@@ -1,0 +1,5 @@
+---
+- name: Role practice
+  hosts: slave1
+  roles:
+    - {role: git, become: yes}
