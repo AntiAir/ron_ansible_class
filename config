@@ -1,0 +1,5 @@
+Host 192.168.30.*
+  KexAlgorithms +diffie-hellman-group1-sha1
+  HostKeyAlgorithms +ssh-rsa
+  PubkeyAcceptedKeyTypes +ssh-rsa
+  Ciphers +aes128-cbc,aes192-cbc,aes256-cbc,3des-cbc

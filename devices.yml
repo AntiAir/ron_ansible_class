@@ -1,0 +1,21 @@
+---
+- name: Configure SNMP Contact
+  hosts: routers
+  connection: network_cli
+  
+  vars:
+    ansible_user: cisco
+    ansible_password: cisco123
+    ansible_network_os: ios
+    
+  tasks:
+    - name: Run show commands
+      cisco.ios.ios_command:
+        commands:
+          - show version | i IOS
+          - show run | i hostname
+      register: show_output
+        
+    - name: Display command output
+      debug:
+        var: show_output.stdout_lines
